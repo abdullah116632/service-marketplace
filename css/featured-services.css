@@ -1,0 +1,212 @@
+/* featured-services.css */
+/* Updated: Fully colorful & vibrant – NO CSS VARIABLES at all */
+/* All styling uses pure class selectors only – zero conflicts guaranteed, prefixed with 'featured-' */
+.featured-services {
+    width: 100%;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #2d0733 0%, #042d20 100%); /* Matching posts-list gradient */
+    padding: 60px 20px;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+}
+
+.featured-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Title */
+.featured-title {
+    font-size: 42px;
+    font-weight: 800;
+    text-align: center;
+    margin: 0 0 40px 0;
+    background: linear-gradient(135deg, #eef1f0, #ffffff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* Grid */
+.featured-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+    gap: 30px;
+    margin-bottom: 50px;
+}
+
+/* Card */
+.featured-card {
+    background: linear-gradient(145deg, #ddd6fe, #f0abfc);
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    transition: all 0.4s ease;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    position: relative;
+}
+
+.featured-card:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+}
+
+.featured-card-image {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.featured-card:hover .featured-card-image {
+    transform: scale(1.08);
+}
+
+.featured-card-content {
+    padding: 28px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.featured-card-title {
+    font-size: 22px;
+    font-weight: 700;
+    margin: 0 0 14px 0;
+    line-height: 1.4;
+}
+
+.featured-card-link {
+    color: #1e293b;
+    text-decoration: none;
+    background: linear-gradient(135deg, #8b5cf6, #ec4899);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    transition: opacity 0.3s ease;
+}
+
+.featured-card-link:hover {
+    opacity: 0.85;
+}
+
+.featured-card-description {
+    font-size: 16px;
+    line-height: 1.7;
+    color: #475569;
+    margin: 0 0 18px 0;
+    flex-grow: 1;
+    background: rgba(255, 255, 255, 0.4);
+    padding: 16px;
+    border-radius: 12px;
+    border-left: 5px solid #ec4899;
+}
+
+.featured-card-category {
+    font-size: 15px;
+    color: #8b5cf6;
+    font-weight: 600;
+    margin: 12px 0 8px 0;
+}
+
+.featured-card-category::before {
+    content: "📁 ";
+}
+
+.featured-card-author {
+    font-size: 15px;
+    color: #64748b;
+    font-weight: 500;
+    margin: 0;
+}
+
+.featured-card-author::before {
+    content: "👤 ";
+    color: #10b981;
+}
+
+.featured-profile-link {
+    color: #64748b;
+    text-decoration: none;
+}
+
+.featured-profile-link:hover {
+    color: #8b5cf6;
+}
+
+/* Type Badge */
+.featured-type-badge {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    padding: 8px 18px;
+    border-radius: 30px;
+    font-size: 0.9rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #ffffff;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.featured-type-badge.need {
+    background: linear-gradient(135deg, #6c5ce7, #a29bfe); /* Purple */
+}
+
+.featured-type-badge.offer {
+    background: linear-gradient(135deg, #fd79a8, #e84393); /* Pink */
+}
+
+/* No Posts */
+.featured-no-posts {
+    padding: 80px 30px;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 20px;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    color: #ffffff;
+    font-size: 1.5rem;
+    max-width: 500px;
+    margin: 0 auto;
+    text-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    text-align: center;
+}
+
+.featured-no-posts i {
+    font-size: 5rem;
+    margin-bottom: 20px;
+    opacity: 0.8;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+    .featured-grid {
+        grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    }
+}
+
+@media (max-width: 768px) {
+    .featured-services {
+        padding: 40px 15px;
+    }
+    .featured-title {
+        font-size: 34px;
+    }
+    .featured-card-content {
+        padding: 24px;
+    }
+    .featured-card-image {
+        height: 200px;
+    }
+}
+
+@media (max-width: 480px) {
+    .featured-title {
+        font-size: 28px;
+    }
+    .featured-card-content {
+        padding: 20px;
+    }
+}

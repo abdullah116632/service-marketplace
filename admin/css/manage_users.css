@@ -1,0 +1,583 @@
+/* ================================================
+   Manage Users Page - Professional Styling
+   All class names prefixed with 'manage-users-'
+   to avoid conflicts with other files
+   ================================================ */
+
+/* ================================================
+   Main Container
+   ================================================ */
+
+.manage-users-container {
+    width: 100%;
+    min-height: calc(100vh - 200px);
+    background: linear-gradient(135deg, #f5f7fa 0%, #e9ecef 100%);
+    padding: 40px 20px;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+}
+
+.manage-users-wrapper {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* ================================================
+   Back Navigation
+   ================================================ */
+
+.manage-users-back-nav {
+    margin-bottom: 25px;
+}
+
+.manage-users-back-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 20px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 14px;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+    border: none;
+    cursor: pointer;
+}
+
+.manage-users-back-btn:hover {
+    background: linear-gradient(135deg, #764ba2 0%, #667eea 100%);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(102, 126, 234, 0.4);
+}
+
+/* ================================================
+   Alert Messages
+   ================================================ */
+
+.manage-users-alert {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 16px 20px;
+    border-radius: 8px;
+    margin-bottom: 24px;
+    font-weight: 500;
+    font-size: 14px;
+}
+
+.manage-users-alert-success {
+    background: linear-gradient(135deg, #d4edda 0%, #c3e6cb 100%);
+    color: #155724;
+    border-left: 4px solid #28a745;
+}
+
+.manage-users-alert-error {
+    background: linear-gradient(135deg, #f8d7da 0%, #f5c6cb 100%);
+    color: #721c24;
+    border-left: 4px solid #dc3545;
+}
+
+.manage-users-alert-icon {
+    font-size: 18px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+/* ================================================
+   Page Header
+   ================================================ */
+
+.manage-users-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 30px;
+    margin-bottom: 30px;
+    padding: 0;
+}
+
+.manage-users-header-content {
+    flex: 1;
+}
+
+.manage-users-title {
+    font-size: 32px;
+    font-weight: 700;
+    color: #1a1a1a;
+    margin: 0 0 8px 0;
+    letter-spacing: -0.8px;
+}
+
+.manage-users-subtitle {
+    font-size: 14px;
+    color: #6c757d;
+    margin: 0;
+    line-height: 1.6;
+    font-weight: 500;
+}
+
+.manage-users-counter {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: white;
+    padding: 20px 30px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+    border: 1px solid #e9ecef;
+    min-width: 140px;
+}
+
+.manage-users-count {
+    display: block;
+    font-size: 32px;
+    font-weight: 700;
+    color: #667eea;
+    line-height: 1;
+    margin-bottom: 6px;
+}
+
+.manage-users-count-label {
+    display: block;
+    font-size: 11px;
+    font-weight: 700;
+    color: #6c757d;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+}
+
+/* ================================================
+   Empty State
+   ================================================ */
+
+.manage-users-empty-state {
+    background: white;
+    padding: 80px 40px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+    border: 1px solid #e9ecef;
+}
+
+.manage-users-empty-icon {
+    font-size: 56px;
+    margin-bottom: 20px;
+    display: block;
+}
+
+.manage-users-empty-title {
+    font-size: 22px;
+    font-weight: 700;
+    color: #1a1a1a;
+    margin: 0 0 12px 0;
+}
+
+.manage-users-empty-text {
+    font-size: 14px;
+    color: #6c757d;
+    margin: 0;
+    line-height: 1.6;
+}
+
+/* ================================================
+   Table Wrapper
+   ================================================ */
+
+.manage-users-table-wrapper {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+    border: 1px solid #e9ecef;
+    overflow: hidden;
+}
+
+/* ================================================
+   Table Styling
+   ================================================ */
+
+.manage-users-table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: auto;
+}
+
+.manage-users-table-head {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+}
+
+.manage-users-th {
+    padding: 18px 16px;
+    text-align: left;
+    font-weight: 700;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    border: none;
+}
+
+.manage-users-th-id {
+    width: 80px;
+    text-align: center;
+}
+
+.manage-users-th-username {
+    width: 160px;
+}
+
+.manage-users-th-email {
+    width: 200px;
+}
+
+.manage-users-th-role {
+    width: 100px;
+}
+
+.manage-users-th-joined {
+    width: 130px;
+}
+
+.manage-users-th-action {
+    width: 120px;
+    text-align: center;
+}
+
+/* ================================================
+   Table Body
+   ================================================ */
+
+.manage-users-tr {
+    border-bottom: 1px solid #e9ecef;
+    transition: background-color 0.3s ease;
+}
+
+.manage-users-tr:hover {
+    background-color: #f8f9fa;
+}
+
+.manage-users-tr-even {
+    background-color: #fafbfc;
+}
+
+.manage-users-tr-even:hover {
+    background-color: #f2f4f8;
+}
+
+.manage-users-td {
+    padding: 16px;
+    font-size: 14px;
+    color: #2c3e50;
+    vertical-align: middle;
+    border: none;
+}
+
+.manage-users-td-id {
+    text-align: center;
+}
+
+.manage-users-td-action {
+    text-align: center;
+}
+
+/* ================================================
+   User Name
+   ================================================ */
+
+.manage-users-user-name {
+    font-weight: 600;
+    color: #1a1a1a;
+}
+
+/* ================================================
+   Email
+   ================================================ */
+
+.manage-users-email-text {
+    color: #667eea;
+    word-break: break-all;
+    font-size: 13px;
+}
+
+/* ================================================
+   ID Badge
+   ================================================ */
+
+.manage-users-id-badge {
+    display: inline-block;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-weight: 700;
+    font-size: 12px;
+    min-width: 40px;
+    text-align: center;
+}
+
+/* ================================================
+   Role Badge
+   ================================================ */
+
+.manage-users-role-badge {
+    display: inline-block;
+    padding: 8px 14px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.manage-users-role-seeker {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+}
+
+.manage-users-role-provider {
+    background: linear-gradient(135deg, #F093FB 0%, #F5576C 100%);
+    color: white;
+}
+
+/* ================================================
+   Delete Button
+   ================================================ */
+
+.manage-users-delete-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 14px;
+    background: linear-gradient(135deg, #FF6B6B 0%, #FF8E72 100%);
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 700;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    border: none;
+    cursor: pointer;
+    box-shadow: 0 2px 8px rgba(255, 107, 107, 0.25);
+    letter-spacing: 0.3px;
+}
+
+.manage-users-delete-btn:hover {
+    background: linear-gradient(135deg, #FF5252 0%, #FF7043 100%);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 16px rgba(255, 107, 107, 0.4);
+}
+
+.manage-users-delete-btn:active {
+    transform: translateY(0);
+}
+
+/* ================================================
+   Responsive Design
+   ================================================ */
+
+@media (max-width: 1024px) {
+    .manage-users-th-email {
+        width: 180px;
+    }
+
+    .manage-users-email-text {
+        font-size: 12px;
+    }
+}
+
+@media (max-width: 768px) {
+    .manage-users-container {
+        padding: 25px 15px;
+    }
+
+    .manage-users-header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .manage-users-title {
+        font-size: 26px;
+    }
+
+    .manage-users-counter {
+        width: 100%;
+        min-width: auto;
+    }
+
+    .manage-users-th {
+        padding: 14px 10px;
+        font-size: 11px;
+    }
+
+    .manage-users-td {
+        padding: 12px 10px;
+        font-size: 13px;
+    }
+
+    .manage-users-th-id,
+    .manage-users-td-id {
+        width: 50px;
+        padding: 12px 6px;
+    }
+
+    .manage-users-th-username,
+    .manage-users-td-username {
+        width: 100px;
+    }
+
+    .manage-users-th-email,
+    .manage-users-td-email {
+        width: 120px;
+    }
+
+    .manage-users-th-role,
+    .manage-users-td-role {
+        width: 80px;
+    }
+
+    .manage-users-th-joined,
+    .manage-users-td-joined {
+        width: 100px;
+    }
+
+    .manage-users-th-action,
+    .manage-users-td-action {
+        width: 90px;
+    }
+
+    .manage-users-delete-btn {
+        padding: 6px 10px;
+        font-size: 11px;
+    }
+
+    .manage-users-id-badge {
+        padding: 4px 8px;
+        font-size: 10px;
+    }
+
+    .manage-users-role-badge {
+        padding: 6px 10px;
+        font-size: 10px;
+    }
+
+    .manage-users-email-text {
+        font-size: 11px;
+    }
+}
+
+@media (max-width: 480px) {
+    .manage-users-container {
+        padding: 15px 10px;
+        min-height: calc(100vh - 120px);
+    }
+
+    .manage-users-back-btn {
+        width: 100%;
+        justify-content: center;
+        font-size: 13px;
+        padding: 9px 16px;
+    }
+
+    .manage-users-title {
+        font-size: 22px;
+    }
+
+    .manage-users-subtitle {
+        font-size: 12px;
+    }
+
+    .manage-users-count {
+        font-size: 28px;
+    }
+
+    .manage-users-table-wrapper {
+        overflow-x: auto;
+    }
+
+    .manage-users-table {
+        min-width: 600px;
+    }
+
+    .manage-users-th {
+        padding: 12px 8px;
+        font-size: 10px;
+    }
+
+    .manage-users-td {
+        padding: 10px 8px;
+        font-size: 12px;
+    }
+
+    .manage-users-th-id,
+    .manage-users-td-id {
+        width: 40px;
+        padding: 10px 4px;
+    }
+
+    .manage-users-user-name {
+        font-size: 12px;
+    }
+
+    .manage-users-email-text {
+        font-size: 10px;
+    }
+
+    .manage-users-delete-btn {
+        padding: 5px 8px;
+        font-size: 10px;
+        gap: 3px;
+    }
+
+    .manage-users-alert {
+        padding: 12px 14px;
+        font-size: 12px;
+    }
+
+    .manage-users-empty-state {
+        padding: 50px 20px;
+    }
+
+    .manage-users-empty-icon {
+        font-size: 42px;
+        margin-bottom: 16px;
+    }
+
+    .manage-users-empty-title {
+        font-size: 18px;
+    }
+
+    .manage-users-empty-text {
+        font-size: 13px;
+    }
+}
+
+/* ================================================
+   Print Styles
+   ================================================ */
+
+@media print {
+    .manage-users-back-btn,
+    .manage-users-delete-btn {
+        display: none;
+    }
+
+    .manage-users-container {
+        background: white;
+        padding: 20px;
+    }
+
+    .manage-users-table-wrapper {
+        box-shadow: none;
+        border: 1px solid #ddd;
+    }
+
+    .manage-users-tr {
+        page-break-inside: avoid;
+    }
+}

@@ -1,0 +1,198 @@
+
+
+.latest-news {
+    background: linear-gradient(135deg, #2d0733 0%, #042d20 100%); /* Purple-blue gradient – energetic and modern */
+    padding: 100px 20px;
+    text-align: center;
+}
+
+.news-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.news-title {
+    font-size: 2.8rem;
+    font-weight: 800;
+    color: #ffffff;
+    margin-bottom: 3.5rem;
+    text-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.news-title::after {
+    content: '';
+    display: block;
+    width: 100px;
+    height: 6px;
+    background: linear-gradient(90deg, #f093fb 0%, #f5576c 100%); /* Pink gradient underline */
+    margin: 20px auto 0;
+    border-radius: 3px;
+}
+
+.news-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 35px;
+}
+
+.news-card {
+    background: linear-gradient(145deg, #fad0c4 0%, #ff9a9e 100%); /* Soft coral gradient */
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.2);
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.news-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.3);
+}
+
+/* Cycle different gradient backgrounds for variety */
+.news-card:nth-child(4n+2) {
+    background: linear-gradient(145deg, #fed6e3 0%, #a8edea 100%); /* Soft pink to mint */
+}
+
+.news-card:nth-child(4n+3) {
+    background: linear-gradient(145deg, #f7d794 0%, #d299c2 100%); /* Warm yellow to lavender */
+}
+
+.news-card:nth-child(4n+4) {
+    background: linear-gradient(145deg, #6e45e2 0%, #88d3ce 100%); /* Purple to teal */
+}
+
+.news-image-wrapper {
+    position: relative;
+    height: 220px;
+    overflow: hidden;
+}
+
+.news-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.news-card:hover .news-image {
+    transform: scale(1.12);
+}
+
+.news-image-placeholder {
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(45deg, rgba(255,255,255,0.3), rgba(255,255,255,0.1));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 4.5rem;
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.news-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(0,0,0,0.6) 0%, transparent 50%);
+    pointer-events: none;
+}
+
+.news-content {
+    padding: 28px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    text-align: left;
+}
+
+.news-title-card {
+    font-size: 1.45rem;
+    font-weight: 700;
+    color: #2d3436;
+    margin-bottom: 14px;
+    line-height: 1.4;
+}
+
+.news-excerpt {
+    font-size: 1.05rem;
+    color: #2d3436;
+    margin-bottom: 20px;
+    flex-grow: 1;
+    line-height: 1.6;
+    background: rgba(255, 255, 255, 0.4);
+    padding: 14px;
+    border-radius: 12px;
+}
+
+.news-meta {
+    display: flex;
+    align-items: center;
+    margin-bottom: 18px;
+    font-size: 0.95rem;
+    color: #2d3436;
+    font-weight: 500;
+}
+
+.news-meta i {
+    margin-right: 10px;
+    color: #ffd93d;
+    font-size: 1.1rem;
+}
+
+.news-date {
+    color: #2d3436;
+}
+
+.news-read-more {
+    display: flex;
+    align-items: center;
+    font-weight: 700;
+    color: #f5576c;
+    font-size: 1.05rem;
+    margin-top: auto;
+    transition: color 0.3s ease;
+}
+
+.news-card:hover .news-read-more {
+    color: #e84393;
+}
+
+.read-more-text {
+    margin-right: 8px;
+}
+
+.news-read-more i {
+    font-size: 1.1rem;
+    transition: transform 0.3s ease;
+}
+
+.news-card:hover .news-read-more i {
+    transform: translateX(6px);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .latest-news {
+        padding: 80px 15px;
+    }
+    
+    .news-title {
+        font-size: 2.2rem;
+    }
+    
+    .news-content {
+        padding: 24px;
+    }
+    
+    .news-title-card {
+        font-size: 1.35rem;
+    }
+    
+    .news-grid {
+        gap: 25px;
+    }
+}

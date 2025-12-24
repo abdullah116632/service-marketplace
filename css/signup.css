@@ -1,0 +1,426 @@
+/* ============================================
+   SIGNUP FORM STYLING - CLASS ONLY, NO VARIABLES
+   ============================================ */
+
+/* Main Container */
+.signup-container {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 30px 20px;
+    background: linear-gradient(135deg, #f093fb 0%, #f5576c 25%, #4facfe 50%, #00f2fe 75%, #667eea 100%);
+    background-size: 400% 400%;
+    animation: signup-gradientShift 15s ease infinite;
+}
+
+@keyframes signup-gradientShift {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* Signup Wrapper */
+.signup-wrapper {
+    width: 100%;
+    max-width: 550px;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    overflow: hidden;
+    animation: signup-slideUp 0.6s ease-out;
+}
+
+@keyframes signup-slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Header Section */
+.signup-header {
+    background: linear-gradient(135deg, #f5576c 0%, #f093fb 50%, #4facfe 100%);
+    padding: 45px 30px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.signup-header::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    right: -50%;
+    width: 250px;
+    height: 250px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+    animation: signup-float 8s ease-in-out infinite;
+}
+
+.signup-header::after {
+    content: '';
+    position: absolute;
+    bottom: -30%;
+    left: -30%;
+    width: 180px;
+    height: 180px;
+    background: rgba(255, 255, 255, 0.08);
+    border-radius: 50%;
+    animation: signup-float 10s ease-in-out infinite reverse;
+}
+
+@keyframes signup-float {
+    0%, 100% { transform: translate(0, 0); }
+    50% { transform: translate(40px, 40px); }
+}
+
+/* Title */
+.signup-title {
+    font-size: 36px;
+    font-weight: 800;
+    color: white;
+    margin: 0 0 10px 0;
+    padding: 0;
+    position: relative;
+    z-index: 1;
+}
+
+/* Subtitle */
+.signup-subtitle {
+    font-size: 15px;
+    color: rgba(255, 255, 255, 0.9);
+    margin: 0;
+    padding: 0;
+    position: relative;
+    z-index: 1;
+    letter-spacing: 0.5px;
+}
+
+/* Error Message */
+.signup-error-message {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 20px 25px;
+    padding: 15px 20px;
+    background: linear-gradient(135deg, #fee2e2 0%, #fecaca 100%);
+    border-left: 4px solid #ef4444;
+    border-radius: 8px;
+    animation: signup-shake 0.5s ease;
+}
+
+@keyframes signup-shake {
+    0%, 100% { transform: translateX(0); }
+    25% { transform: translateX(-5px); }
+    75% { transform: translateX(5px); }
+}
+
+.signup-error-icon {
+    font-size: 20px;
+    flex-shrink: 0;
+}
+
+.signup-error-text {
+    color: #991b1b;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+/* Form */
+.signup-form {
+    padding: 35px 30px;
+}
+
+/* Form Group */
+.signup-form-group {
+    margin-bottom: 22px;
+    position: relative;
+}
+
+/* Label */
+.signup-label {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    color: #1f2937;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.signup-optional {
+    font-size: 12px;
+    color: #9ca3af;
+    font-weight: 500;
+    text-transform: lowercase;
+    letter-spacing: 0;
+}
+
+/* Input Fields */
+.signup-input {
+    width: 100%;
+    padding: 14px 16px 14px 48px;
+    font-size: 15px;
+    border: 2px solid #e5e7eb;
+    border-radius: 10px;
+    font-family: inherit;
+    transition: all 0.3s ease;
+    background: white;
+    color: #1f2937;
+    box-sizing: border-box;
+}
+
+.signup-input:focus {
+    outline: none;
+    border-color: #f5576c;
+    box-shadow: 0 0 0 4px rgba(245, 87, 108, 0.1);
+    background: #fff5f6;
+}
+
+.signup-input::placeholder {
+    color: #d1d5db;
+}
+
+/* Input Icon */
+.signup-input-icon {
+    position: absolute;
+    left: 16px;
+    top: 48px;
+    font-size: 18px;
+    pointer-events: none;
+}
+
+/* Select Dropdown */
+.signup-select {
+    width: 100%;
+    padding: 14px 16px 14px 48px;
+    font-size: 15px;
+    border: 2px solid #e5e7eb;
+    border-radius: 10px;
+    font-family: inherit;
+    transition: all 0.3s ease;
+    background: white;
+    color: #1f2937;
+    box-sizing: border-box;
+    appearance: none;
+    cursor: pointer;
+}
+
+.signup-select:focus {
+    outline: none;
+    border-color: #f5576c;
+    box-shadow: 0 0 0 4px rgba(245, 87, 108, 0.1);
+    background: #fff5f6;
+}
+
+.signup-select-icon {
+    position: absolute;
+    right: 16px;
+    top: 48px;
+    font-size: 12px;
+    pointer-events: none;
+    color: #9ca3af;
+}
+
+/* Terms & Conditions */
+.signup-terms {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 28px;
+    padding: 15px 0;
+}
+
+/* Checkbox */
+.signup-checkbox {
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+    accent-color: #f5576c;
+    border-radius: 4px;
+    flex-shrink: 0;
+}
+
+/* Checkbox Label */
+.signup-checkbox-label {
+    font-size: 14px;
+    color: #6b7280;
+    cursor: pointer;
+    margin: 0;
+    padding: 0;
+}
+
+/* Signup Button */
+.signup-btn {
+    width: 100%;
+    padding: 15px 20px;
+    background: linear-gradient(135deg, #f5576c 0%, #f093fb 100%);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    box-shadow: 0 10px 30px rgba(245, 87, 108, 0.3);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    position: relative;
+    overflow: hidden;
+    font-family: inherit;
+}
+
+.signup-btn::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.4), transparent);
+    transition: left 0.6s ease;
+}
+
+.signup-btn:hover::before {
+    left: 100%;
+}
+
+.signup-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 15px 40px rgba(245, 87, 108, 0.4);
+}
+
+.signup-btn:active {
+    transform: translateY(-1px);
+}
+
+/* Footer Section */
+.signup-footer {
+    padding: 25px 30px;
+    background: #f9fafb;
+    border-top: 1px solid #e5e7eb;
+    text-align: center;
+}
+
+/* Footer Text */
+.signup-footer-text {
+    font-size: 15px;
+    color: #6b7280;
+    margin: 0;
+    padding: 0;
+}
+
+/* Link */
+.signup-link {
+    color: #f5576c;
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.signup-link::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: linear-gradient(90deg, #f5576c, #f093fb);
+    transition: width 0.3s ease;
+}
+
+.signup-link:hover::after {
+    width: 100%;
+}
+
+.signup-link:hover {
+    color: #f093fb;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    .signup-wrapper {
+        max-width: 100%;
+        border-radius: 15px;
+    }
+
+    .signup-header {
+        padding: 35px 20px;
+    }
+
+    .signup-title {
+        font-size: 28px;
+    }
+
+    .signup-subtitle {
+        font-size: 14px;
+    }
+
+    .signup-form {
+        padding: 25px 20px;
+    }
+
+    .signup-form-group {
+        margin-bottom: 18px;
+    }
+
+    .signup-input,
+    .signup-select {
+        padding: 12px 14px 12px 44px;
+        font-size: 14px;
+    }
+
+    .signup-input-icon,
+    .signup-select-icon {
+        font-size: 16px;
+    }
+
+    .signup-btn {
+        padding: 13px 16px;
+        font-size: 15px;
+        letter-spacing: 0.5px;
+    }
+
+    .signup-footer {
+        padding: 20px;
+    }
+
+    .signup-footer-text {
+        font-size: 13px;
+    }
+
+    .signup-error-message {
+        margin: 15px 20px;
+    }
+}
+
+@media (max-width: 380px) {
+    .signup-title {
+        font-size: 24px;
+    }
+
+    .signup-form {
+        padding: 20px 15px;
+    }
+
+    .signup-label {
+        font-size: 13px;
+    }
+
+    .signup-input,
+    .signup-select {
+        padding: 11px 12px 11px 40px;
+        font-size: 13px;
+    }
+
+    .signup-checkbox-label {
+        font-size: 13px;
+    }
+}

@@ -1,0 +1,333 @@
+/* ================================================
+   Rate User Page - Professional Styling
+   All class names prefixed with 'rate-user-'
+   to avoid conflicts with other files
+   ================================================ */
+
+/* ================================================
+   Main Container
+   ================================================ */
+
+.rate-user-container {
+    width: 100%;
+    min-height: calc(100vh - 200px);
+    background: linear-gradient(135deg, #f5f7fa 0%, #e9ecef 100%);
+    padding: 40px 20px;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+}
+
+.rate-user-wrapper {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* ================================================
+   Top Navigation
+   ================================================ */
+
+.rate-user-top-nav {
+    margin-bottom: 25px;
+}
+
+.rate-user-back-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 20px;
+    background: #ffffff;
+    color: #667eea;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 14px;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    border: 1px solid #e9ecef;
+    cursor: pointer;
+}
+
+.rate-user-back-btn:hover {
+    background: #f8f9fa;
+    transform: translateX(-4px);
+    box-shadow: 0 4px 12px rgba(102, 126, 234, 0.2);
+}
+
+.rate-user-back-btn:active {
+    transform: translateX(-2px);
+}
+
+/* ================================================
+   Alert Messages
+   ================================================ */
+
+.rate-user-alert {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 16px 20px;
+    border-radius: 8px;
+    margin-bottom: 24px;
+    font-weight: 500;
+    font-size: 14px;
+    animation: slideInDown 0.4s ease-out;
+}
+
+.rate-user-alert-success {
+    background: linear-gradient(135deg, #d4edda 0%, #c3e6cb 100%);
+    color: #155724;
+    border-left: 4px solid #28a745;
+}
+
+.rate-user-alert-error {
+    background: linear-gradient(135deg, #f8d7da 0%, #f5c6cb 100%);
+    color: #721c24;
+    border-left: 4px solid #dc3545;
+}
+
+.rate-user-alert-icon {
+    font-size: 18px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* ================================================
+   Page Header
+   ================================================ */
+
+.rate-user-header {
+    margin-bottom: 30px;
+}
+
+.rate-user-page-title {
+    font-size: 32px;
+    font-weight: 700;
+    color: #1a1a1a;
+    margin: 0 0 10px 0;
+    letter-spacing: -0.8px;
+}
+
+.rate-user-post-title {
+    font-size: 15px;
+    color: #6c757d;
+    margin: 0;
+    line-height: 1.6;
+}
+
+.rate-user-post-title strong {
+    color: #667eea;
+    font-weight: 600;
+}
+
+/* ================================================
+   Form
+   ================================================ */
+
+.rate-user-form {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+    border: 1px solid #e9ecef;
+}
+
+/* Form Group */
+.rate-user-form-group {
+    margin-bottom: 25px;
+}
+
+.rate-user-form-label {
+    display: block;
+    font-size: 14px;
+    font-weight: 700;
+    color: #1a1a1a;
+    margin-bottom: 10px;
+    letter-spacing: -0.2px;
+}
+
+/* Select */
+.rate-user-form-select {
+    width: 100%;
+    padding: 12px 16px;
+    border: 1px solid #e9ecef;
+    border-radius: 8px;
+    font-size: 16px;
+    color: #2c3e50;
+    background: #ffffff;
+    cursor: pointer;
+    appearance: none;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.04);
+}
+
+.rate-user-form-select:hover {
+    border-color: #d1d5db;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.08);
+}
+
+.rate-user-form-select:focus {
+    outline: none;
+    border-color: #667eea;
+    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.2);
+}
+
+/* Textarea */
+.rate-user-form-textarea {
+    width: 100%;
+    padding: 12px 16px;
+    border: 1px solid #e9ecef;
+    border-radius: 8px;
+    font-size: 16px;
+    color: #2c3e50;
+    background: #ffffff;
+    min-height: 120px;
+    resize: vertical;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.04);
+}
+
+.rate-user-form-textarea:hover {
+    border-color: #d1d5db;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.08);
+}
+
+.rate-user-form-textarea:focus {
+    outline: none;
+    border-color: #667eea;
+    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.2);
+}
+
+/* Form Actions */
+.rate-user-form-actions {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+/* Submit Button */
+.rate-user-submit-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 12px 24px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow: 0 4px 15px rgba(102, 126, 234, 0.35);
+}
+
+.rate-user-submit-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(102, 126, 234, 0.5);
+}
+
+.rate-user-submit-btn:active {
+    transform: translateY(-1px);
+}
+
+/* ================================================
+   Animations
+   ================================================ */
+
+@keyframes slideInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.rate-user-alert {
+    animation: slideInDown 0.4s ease-out;
+}
+
+/* ================================================
+   Responsive Design
+   ================================================ */
+
+@media (max-width: 768px) {
+    .rate-user-container {
+        padding: 25px 15px;
+    }
+
+    .rate-user-wrapper {
+        padding: 0;
+    }
+
+    .rate-user-page-title {
+        font-size: 26px;
+    }
+
+    .rate-user-form {
+        padding: 24px;
+    }
+
+    .rate-user-form-actions {
+        flex-direction: column;
+    }
+
+    .rate-user-submit-btn {
+        width: 100%;
+        justify-content: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .rate-user-container {
+        padding: 15px 10px;
+        min-height: calc(100vh - 120px);
+    }
+
+    .rate-user-page-title {
+        font-size: 22px;
+    }
+
+    .rate-user-back-btn {
+        width: 100%;
+        justify-content: center;
+        font-size: 13px;
+        padding: 9px 16px;
+    }
+
+    .rate-user-form {
+        padding: 20px;
+    }
+
+    .rate-user-form-label {
+        font-size: 13px;
+    }
+
+    .rate-user-form-select,
+    .rate-user-form-textarea {
+        font-size: 15px;
+    }
+
+    .rate-user-submit-btn {
+        font-size: 14px;
+        padding: 11px 20px;
+    }
+}
+
+/* ================================================
+   Print Styles
+   ================================================ */
+
+@media print {
+    .rate-user-back-btn,
+    .rate-user-submit-btn {
+        display: none;
+    }
+
+    .rate-user-container {
+        background: white;
+    }
+}

@@ -1,0 +1,185 @@
+/* =====================================
+   UPDATE POST PAGE (NO CONFLICT CSS)
+   Prefix used: up-
+===================================== */
+
+.up-container {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #f3f6fb, #eef2ff);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 15px;
+}
+
+.up-card {
+    background: #ffffff;
+    width: 100%;
+    max-width: 750px;
+    border-radius: 14px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+    padding: 30px 32px 34px;
+}
+
+/* ================= Header ================= */
+
+.up-header {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    align-items: center;
+    margin-bottom: 28px;
+}
+
+.up-back-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+
+    background: #eef2ff;          /* soft blue background */
+    color: #2563eb;
+
+    padding: 8px 14px;
+    margin-bottom: 10px;
+
+    border: 1px solid #c7d2fe;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    text-decoration: none;
+
+    transition: all 0.2s ease;
+}
+
+/* Hover effect */
+.up-back-btn:hover {
+    background: #e0e7ff;
+    border-color: #a5b4fc;
+    color: #1d4ed8;
+    box-shadow: 0 4px 10px rgba(37, 99, 235, 0.15);
+    text-decoration: none;
+}
+
+/* Active / click effect */
+.up-back-btn:active {
+    transform: scale(0.97);
+}
+
+
+.up-back-btn:hover {
+    text-decoration: underline;
+}
+
+.up-back-icon {
+    font-size: 18px;
+}
+
+.up-title {
+    text-align: center;
+    font-size: 26px;
+    font-weight: 600;
+    color: #111827;
+}
+
+/* ================= Form ================= */
+
+.up-form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+
+.up-label {
+    font-size: 14px;
+    font-weight: 500;
+    color: #374151;
+    margin-bottom: 6px;
+}
+
+/* Inputs */
+
+.up-form-group input[type="text"],
+.up-form-group textarea,
+.up-form-group select {
+    padding: 12px 14px;
+    font-size: 14px;
+    border-radius: 8px;
+    border: 1px solid #d1d5db;
+    outline: none;
+    transition: all 0.2s ease;
+    background: #fff;
+}
+
+.up-form-group textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+.up-form-group input:focus,
+.up-form-group textarea:focus,
+.up-form-group select:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+/* File Input */
+
+.up-form-group input[type="file"] {
+    font-size: 13px;
+}
+
+/* ================= Image Preview ================= */
+
+.up-preview-container {
+    margin-top: 12px;
+    border-radius: 10px;
+    border: 1px dashed #c7d2fe;
+    padding: 10px;
+    background: #f8fafc;
+    display: flex;
+    justify-content: center;
+}
+
+.up-preview-img {
+    max-width: 100%;
+    max-height: 220px;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+/* ================= Submit Button ================= */
+
+.up-submit-btn {
+    width: 100%;
+    background: linear-gradient(135deg, #2563eb, #1d4ed8);
+    color: #ffffff;
+    padding: 14px 0;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.up-submit-btn:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 10px 24px rgba(37, 99, 235, 0.35);
+}
+
+.up-submit-btn:active {
+    transform: scale(0.98);
+}
+
+/* ================= Responsive ================= */
+
+@media (max-width: 640px) {
+    .up-card {
+        padding: 24px 20px;
+    }
+
+    .up-title {
+        font-size: 22px;
+    }
+}

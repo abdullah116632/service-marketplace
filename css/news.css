@@ -1,0 +1,135 @@
+/* single_news.css */
+/* Styling for single news page – colorful, clean, and responsive */
+
+.sn-container {
+    max-width: 900px;
+    margin: 60px auto;
+    padding: 20px 30px;
+    background: linear-gradient(135deg, #87e0bb, #e1b7ab);
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.sn-back-btn {
+    display: inline-block;
+    margin-bottom: 30px;
+    padding: 12px 28px;
+    background: linear-gradient(135deg, #8b5cf6, #ec4899);
+    color: #fff;
+    font-weight: 700;
+    border-radius: 50px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    box-shadow: 0 6px 20px rgba(139, 92, 246, 0.3);
+}
+
+.sn-back-btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 30px rgba(139, 92, 246, 0.5);
+}
+
+.sn-article {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.sn-image {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 16px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+    transition: transform 0.4s ease;
+}
+
+.sn-image:hover {
+    transform: scale(1.03);
+}
+
+.sn-title {
+    font-size: 2.4rem;
+    font-weight: 800;
+    color: #1e293b;
+    margin: 10px 0;
+    text-align: left;
+}
+
+.sn-published {
+    font-size: 0.95rem;
+    color: #64748b;
+    font-weight: 500;
+}
+
+.sn-content {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #334155;
+    background: rgba(255, 255, 255, 0.6);
+    padding: 20px;
+    border-radius: 12px;
+    border-left: 5px solid #8b5cf6;
+}
+
+.sn-footer {
+    margin-top: 40px;
+    text-align: left;
+}
+
+/* Placeholder when image is missing */
+.sn-image-placeholder {
+    width: 100%;
+    height: 400px;
+    background: linear-gradient(135deg, #e0e7ff, #f0f4ff);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 16px;
+    font-size: 5rem;
+    color: #8b5cf6;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .sn-container {
+        padding: 20px 15px;
+    }
+
+    .sn-image {
+        height: 250px;
+    }
+
+    .sn-title {
+        font-size: 1.8rem;
+    }
+
+    .sn-content {
+        font-size: 1rem;
+        padding: 16px;
+    }
+
+    .sn-back-btn {
+        padding: 10px 24px;
+        font-size: 0.95rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .sn-image {
+        height: 200px;
+    }
+
+    .sn-title {
+        font-size: 1.6rem;
+    }
+
+    .sn-content {
+        font-size: 0.95rem;
+        padding: 14px;
+    }
+
+    .sn-back-btn {
+        padding: 8px 20px;
+        font-size: 0.9rem;
+    }
+}

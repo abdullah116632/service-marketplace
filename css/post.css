@@ -1,0 +1,200 @@
+/* post-page.css */
+/* Styling for individual post page – colorful, clean, card layout */
+
+.post-page {
+    max-width: 900px;
+    margin: 60px auto;
+    padding: 20px 30px;
+    background: linear-gradient(135deg, #84e3b8, #e696da);
+    border-radius: 16px;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.1);
+}
+
+.post-success-message {
+    padding: 14px 20px;
+    margin-bottom: 20px;
+    background: #10b981;
+    color: #fff;
+    font-weight: 600;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.post-title {
+    font-size: 2.2rem;
+    font-weight: 800;
+    margin-bottom: 20px;
+    color: #1e293b;
+    text-align: left;
+}
+
+.post-image {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 16px;
+    margin-bottom: 20px;
+    transition: transform 0.4s ease;
+}
+
+.post-image:hover {
+    transform: scale(1.03);
+}
+
+.post-description {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #334155;
+    margin-bottom: 16px;
+    background: rgba(255, 255, 255, 0.6);
+    padding: 18px;
+    border-radius: 12px;
+    border-left: 5px solid #8b5cf6;
+}
+
+.post-category-tag {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #8b5cf6;
+    margin-bottom: 30px;
+}
+
+.post-section-title {
+    font-size: 1.6rem;
+    font-weight: 700;
+    margin-top: 30px;
+    margin-bottom: 16px;
+    color: #1e293b;
+}
+
+.post-profile {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 30px;
+    background: rgba(255,255,255,0.5);
+    padding: 16px;
+    border-radius: 12px;
+    border-left: 5px solid #ec4899;
+}
+
+.post-profile-image {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #8b5cf6;
+}
+
+.post-profile-text {
+    margin: 0;
+    color: #334155;
+}
+
+.post-profile-link {
+    color: #8b5cf6;
+    font-weight: 600;
+    text-decoration: none;
+    transition: opacity 0.3s ease;
+}
+
+.post-profile-link:hover {
+    opacity: 0.8;
+}
+
+/* Form styling */
+.post-form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    background: rgba(255,255,255,0.7);
+    padding: 20px;
+    border-radius: 16px;
+    border-left: 5px solid #ec4899;
+}
+
+.post-form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.post-form-label {
+    font-weight: 600;
+    margin-bottom: 6px;
+    color: #1e293b;
+}
+
+.post-form-input,
+.post-form-textarea {
+    padding: 12px 16px;
+    font-size: 1rem;
+    border-radius: 12px;
+    border: 1px solid #cbd5e1;
+    outline: none;
+    resize: vertical;
+}
+
+.post-form-input:focus,
+.post-form-textarea:focus {
+    border-color: #8b5cf6;
+    box-shadow: 0 0 8px rgba(139,92,246,0.3);
+}
+
+.post-btn {
+    padding: 14px 28px;
+    background: linear-gradient(135deg, #8b5cf6, #ec4899);
+    color: #fff;
+    font-weight: 700;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.post-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .post-page {
+        padding: 20px 15px;
+    }
+
+    .post-image {
+        height: 250px;
+    }
+
+    .post-title {
+        font-size: 1.8rem;
+    }
+
+    .post-section-title {
+        font-size: 1.4rem;
+    }
+
+    .post-profile-image {
+        width: 60px;
+        height: 60px;
+    }
+}
+
+@media (max-width: 480px) {
+    .post-image {
+        height: 200px;
+    }
+
+    .post-title {
+        font-size: 1.6rem;
+    }
+
+    .post-section-title {
+        font-size: 1.2rem;
+    }
+
+    .post-btn {
+        padding: 12px 24px;
+        font-size: 0.95rem;
+    }
+}

@@ -1,0 +1,637 @@
+/* ================================================
+   View Bids Page - Professional Styling
+   All class names prefixed with 'view-bids-'
+   to avoid conflicts with other files
+   ================================================ */
+
+/* ================================================
+   Main Container
+   ================================================ */
+
+.view-bids-container {
+    width: 100%;
+    min-height: calc(100vh - 200px);
+    background: linear-gradient(135deg, #f5f7fa 0%, #e9ecef 100%);
+    padding: 40px 20px;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+}
+
+.view-bids-wrapper {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+/* ================================================
+   Top Navigation
+   ================================================ */
+
+.view-bids-top-nav {
+    margin-bottom: 25px;
+}
+
+.view-bids-back-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 20px;
+    background: #ffffff;
+    color: #667eea;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 14px;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    border: 1px solid #e9ecef;
+    cursor: pointer;
+}
+
+.view-bids-back-btn:hover {
+    background: #f8f9fa;
+    transform: translateX(-4px);
+    box-shadow: 0 4px 12px rgba(102, 126, 234, 0.2);
+}
+
+.view-bids-back-btn:active {
+    transform: translateX(-2px);
+}
+
+/* ================================================
+   Alert Messages
+   ================================================ */
+
+.view-bids-alert {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 16px 20px;
+    border-radius: 8px;
+    margin-bottom: 24px;
+    font-weight: 500;
+    font-size: 14px;
+    animation: slideInDown 0.4s ease-out;
+}
+
+.view-bids-alert-success {
+    background: linear-gradient(135deg, #d4edda 0%, #c3e6cb 100%);
+    color: #155724;
+    border-left: 4px solid #28a745;
+}
+
+.view-bids-alert-error {
+    background: linear-gradient(135deg, #f8d7da 0%, #f5c6cb 100%);
+    color: #721c24;
+    border-left: 4px solid #dc3545;
+}
+
+.view-bids-alert-icon {
+    font-size: 18px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* ================================================
+   Page Header
+   ================================================ */
+
+.view-bids-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 30px;
+    margin-bottom: 30px;
+    padding: 0;
+}
+
+.view-bids-header-content {
+    flex: 1;
+}
+
+.view-bids-page-title {
+    font-size: 32px;
+    font-weight: 700;
+    color: #1a1a1a;
+    margin: 0 0 10px 0;
+    letter-spacing: -0.8px;
+}
+
+.view-bids-post-title {
+    font-size: 15px;
+    color: #6c757d;
+    margin: 0;
+    line-height: 1.6;
+}
+
+.view-bids-post-title strong {
+    color: #667eea;
+    font-weight: 600;
+}
+
+/* ================================================
+   Bid Counter
+   ================================================ */
+
+.view-bids-counter {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: white;
+    padding: 20px 30px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+    border: 1px solid #e9ecef;
+}
+
+.view-bids-count {
+    display: block;
+    font-size: 32px;
+    font-weight: 700;
+    color: #667eea;
+    line-height: 1;
+    margin-bottom: 6px;
+}
+
+.view-bids-count-label {
+    display: block;
+    font-size: 12px;
+    font-weight: 600;
+    color: #6c757d;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* ================================================
+   Bids List Container
+   ================================================ */
+
+.view-bids-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* ================================================
+   Empty State
+   ================================================ */
+
+.view-bids-empty-state {
+    background: white;
+    padding: 60px 40px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+    border: 1px solid #e9ecef;
+}
+
+.view-bids-empty-icon {
+    font-size: 48px;
+    margin-bottom: 16px;
+}
+
+.view-bids-empty-title {
+    font-size: 20px;
+    font-weight: 700;
+    color: #1a1a1a;
+    margin: 0 0 10px 0;
+}
+
+.view-bids-empty-text {
+    font-size: 14px;
+    color: #6c757d;
+    margin: 0;
+    line-height: 1.6;
+    max-width: 400px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* ================================================
+   Bid Card
+   ================================================ */
+
+.view-bids-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+    transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+    border-left: 4px solid transparent;
+    border: 1px solid #e9ecef;
+    animation: slideInUp 0.5s ease-out;
+}
+
+.view-bids-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.12);
+}
+
+.view-bids-card-accepted {
+    border-left-color: #28a745;
+    background: linear-gradient(135deg, #ffffff 0%, #f8fffe 100%);
+}
+
+/* ================================================
+   Card Top Section
+   ================================================ */
+
+.view-bids-card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+    border-bottom: 1px solid #e9ecef;
+    background: linear-gradient(135deg, #fafbfc 0%, #f5f7fa 100%);
+}
+
+.view-bids-provider-info {
+    flex: 1;
+}
+
+.view-bids-provider-name {
+    font-size: 18px;
+    font-weight: 700;
+    color: #1a1a1a;
+    margin: 0 0 6px 0;
+}
+
+.view-bids-provider-link {
+    color: #667eea;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.view-bids-provider-link:hover {
+    color: #764ba2;
+}
+
+.view-bids-bid-number {
+    font-size: 12px;
+    font-weight: 600;
+    color: #6c757d;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* ================================================
+   Time & Price Section
+   ================================================ */
+
+.view-bids-time-price {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 8px;
+}
+
+.view-bids-date {
+    font-size: 12px;
+    color: #6c757d;
+    font-weight: 500;
+}
+
+.view-bids-price {
+    font-size: 24px;
+    font-weight: 700;
+    color: #667eea;
+    line-height: 1;
+}
+
+/* ================================================
+   Card Body (Proposal)
+   ================================================ */
+
+.view-bids-card-body {
+    padding: 24px 20px;
+}
+
+.view-bids-proposal-label {
+    font-size: 12px;
+    font-weight: 700;
+    color: #6c757d;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 10px;
+    display: block;
+}
+
+.view-bids-proposal-text {
+    font-size: 14px;
+    color: #2c3e50;
+    line-height: 1.7;
+    word-wrap: break-word;
+    white-space: pre-wrap;
+    max-height: 200px;
+    overflow-y: auto;
+}
+
+/* ================================================
+   Card Footer (Actions)
+   ================================================ */
+
+.view-bids-card-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 16px 20px;
+    border-top: 1px solid #e9ecef;
+    background: #fafbfc;
+}
+
+.view-bids-left-actions {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+/* ================================================
+   Status Badges
+   ================================================ */
+
+.view-bids-status-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 14px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+}
+
+.view-bids-status-accepted {
+    background: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+}
+
+.view-bids-status-rated {
+    background: #e7f3ff;
+    color: #0066cc;
+    border: 1px solid #cce5ff;
+}
+
+/* ================================================
+   Action Buttons
+   ================================================ */
+
+.view-bids-action-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 16px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    border: none;
+    cursor: pointer;
+    letter-spacing: 0.3px;
+}
+
+.view-bids-accept-btn {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    box-shadow: 0 2px 8px rgba(102, 126, 234, 0.25);
+}
+
+.view-bids-accept-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 16px rgba(102, 126, 234, 0.4);
+}
+
+.view-bids-accept-btn:active {
+    transform: translateY(0);
+}
+
+.view-bids-rate-btn {
+    background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+    color: white;
+    box-shadow: 0 2px 8px rgba(245, 87, 108, 0.25);
+}
+
+.view-bids-rate-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 16px rgba(245, 87, 108, 0.4);
+}
+
+.view-bids-rate-btn:active {
+    transform: translateY(0);
+}
+
+/* ================================================
+   Animations
+   ================================================ */
+
+@keyframes slideInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slideInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.view-bids-card:nth-child(1) {
+    animation-delay: 0.1s;
+}
+
+.view-bids-card:nth-child(2) {
+    animation-delay: 0.2s;
+}
+
+.view-bids-card:nth-child(3) {
+    animation-delay: 0.3s;
+}
+
+.view-bids-card:nth-child(n+4) {
+    animation-delay: 0.4s;
+}
+
+/* ================================================
+   Responsive Design
+   ================================================ */
+
+@media (max-width: 768px) {
+    .view-bids-container {
+        padding: 25px 15px;
+    }
+
+    .view-bids-wrapper {
+        padding: 0;
+    }
+
+    .view-bids-header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .view-bids-page-title {
+        font-size: 26px;
+    }
+
+    .view-bids-counter {
+        width: 100%;
+    }
+
+    .view-bids-card-top {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .view-bids-time-price {
+        align-items: flex-start;
+        width: 100%;
+    }
+
+    .view-bids-card-footer {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .view-bids-left-actions {
+        width: 100%;
+        flex-direction: column;
+    }
+
+    .view-bids-action-btn {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .view-bids-status-badge {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .view-bids-price {
+        font-size: 20px;
+    }
+
+    .view-bids-proposal-text {
+        max-height: 150px;
+    }
+}
+
+@media (max-width: 480px) {
+    .view-bids-container {
+        padding: 15px 10px;
+        min-height: calc(100vh - 120px);
+    }
+
+    .view-bids-page-title {
+        font-size: 22px;
+    }
+
+    .view-bids-back-btn {
+        width: 100%;
+        justify-content: center;
+        font-size: 13px;
+        padding: 9px 16px;
+    }
+
+    .view-bids-counter {
+        padding: 16px 20px;
+    }
+
+    .view-bids-count {
+        font-size: 28px;
+        margin-bottom: 4px;
+    }
+
+    .view-bids-count-label {
+        font-size: 10px;
+    }
+
+    .view-bids-card {
+        border-radius: 8px;
+    }
+
+    .view-bids-card-top {
+        padding: 16px;
+    }
+
+    .view-bids-provider-name {
+        font-size: 16px;
+    }
+
+    .view-bids-price {
+        font-size: 18px;
+    }
+
+    .view-bids-card-body {
+        padding: 16px;
+    }
+
+    .view-bids-proposal-text {
+        font-size: 13px;
+        max-height: 120px;
+    }
+
+    .view-bids-card-footer {
+        padding: 12px 16px;
+        gap: 10px;
+    }
+
+    .view-bids-action-btn,
+    .view-bids-status-badge {
+        font-size: 11px;
+        padding: 7px 12px;
+    }
+
+    .view-bids-empty-state {
+        padding: 40px 20px;
+    }
+
+    .view-bids-empty-icon {
+        font-size: 36px;
+    }
+
+    .view-bids-empty-title {
+        font-size: 18px;
+    }
+
+    .view-bids-empty-text {
+        font-size: 13px;
+    }
+}
+
+/* ================================================
+   Print Styles
+   ================================================ */
+
+@media print {
+    .view-bids-back-btn,
+    .view-bids-action-btn {
+        display: none;
+    }
+
+    .view-bids-card {
+        break-inside: avoid;
+        page-break-inside: avoid;
+    }
+
+    .view-bids-container {
+        background: white;
+    }
+}
